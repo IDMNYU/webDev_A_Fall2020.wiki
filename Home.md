@@ -1,2 +1,2 @@
-### Welcome to the Intro to Web Dev - Section C all2020 wiki!
+### Welcome to the Intro to Web Dev - Section A Fall2020 wiki!
 * Rebecca Sample -

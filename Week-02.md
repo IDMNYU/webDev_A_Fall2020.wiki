@@ -10,4 +10,4 @@
 * Take a screenshot of your webpage and post it literally anywhere on the web. Add your name below and post a link to your webpage below.
 
 ##### Student Work:
-
+* Rebecca - [the impossibility of death in the mind of someon eliving](http://www.google.com)

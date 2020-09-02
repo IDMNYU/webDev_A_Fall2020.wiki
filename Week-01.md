@@ -2,7 +2,7 @@
 * Intro to Course
 * What is the web?
 * Intro to GitHub
-* Intro to HTML
+* [Here are the syllabus and the slides from today](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week01) - Please note that any text in green is an embedded link. If you download the pdf you can click the resources.
 
 ##### Assignment for next week:
 1. Sign up for Github. Make sure to verify your account. Once verified - email me yr username. You will receive another email saying "IDMNYU wants to collaborate" - accept it!

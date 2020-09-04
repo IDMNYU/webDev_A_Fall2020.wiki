@@ -1,2 +1,3 @@
 ### Welcome to the Intro to Web Dev - Section A Fall2020 wiki!
 * Rebecca 💬
+* Ruiqi 永远滴神

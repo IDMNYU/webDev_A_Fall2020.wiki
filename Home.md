@@ -2,3 +2,4 @@
 * Rebecca 💬
 * Ruiqi 永远滴神
 * Edmund Cheng 🐶
+* Brandon Win 😔

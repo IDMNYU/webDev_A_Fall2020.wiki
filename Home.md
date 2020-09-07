@@ -3,3 +3,4 @@
 * Ruiqi 永远滴神
 * Edmund Cheng 🐶
 * Brandon Win 😔
+* Junwei Shi 🐑简尼！

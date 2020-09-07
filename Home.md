@@ -4,3 +4,4 @@
 * Edmund Cheng 🐶
 * Brandon Win 😔
 * Junwei Shi 🐑简尼！
+* Pamela Buscema🦄✨

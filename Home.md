@@ -8,4 +8,4 @@
 * Annlie Nguyen 🌱
 * Hosanna Tandi ^_^
 * Christian Huh 👍 
-* Leslie Huynh 🔥
+* Leslie Huynh 🥴

@@ -6,3 +6,4 @@
 * Junwei Shi 🐑简尼！
 * Pamela Buscema🦄✨
 * Annlie Nguyen 🌱
+* Hosanna Tandi ^_^

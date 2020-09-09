@@ -12,4 +12,3 @@
 
 ##### Student Work:
 * Rebecca - tbd
-* Edmund Cheng - [See my post hosted here](https://2193-edmund.netlify.app/)

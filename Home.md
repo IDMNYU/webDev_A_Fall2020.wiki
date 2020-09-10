@@ -11,3 +11,4 @@
 * Leslie Huynh 🥴
 * Laiba Sarwar :) 
 * Derek Dincer ☉
+* halenur komsul &

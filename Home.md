@@ -13,3 +13,4 @@
 * Derek Dincer ☉
 * halenur komsul &
 * Leon Caleb Christian ☿
+* Annie A Dedas ♛

@@ -16,5 +16,5 @@
 * Laiba Sarwar - Here is the link to the website [screenshots](https://drive.google.com/file/d/1JN4vnWwq6mTI08erXOsAoWdTRPqCgmVy/view?usp=sharing). The source code for the website is [here](https://github.com/laibasarwar/introtowebdev.git). 
 * Nicole Zhao - Here is my [website](https://nz816.github.io/DM2193_WEBDEV/). The source code and screenshots of the page can be found [here](https://github.com/nz816/DM2193_WEBDEV).
 * annlie - my code is [here](https://github.com/annlie/webdev/blob/master/weektwo.html) and my website image is [here](https://i.imgur.com/6uG32Wi.png)
-* Annie Dedas my code is [here](https://github.com/anniededas/code), the screenshot of the [website](file:///Users/anniededas/Desktop/week%2002/index.html) can also be found there
+* Annie Dedas my code is [here](https://github.com/anniededas/code), the screenshot of the website can also be found there
 

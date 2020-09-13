@@ -18,3 +18,4 @@
 * annlie - my code is [here](https://github.com/annlie/webdev/blob/master/weektwo.html) and my website image is [here](https://i.imgur.com/6uG32Wi.png)
 * Annie Dedas - my code is [here](https://github.com/anniededas/code), the screenshot of the website can also be found there
 * Pamela Buscema - code screenshots are [here](https://github.com/pbuscema/Code) and site screenshot is [here](https://github.com/pbuscema/Code/blob/master/berger_site.jpg)
+* halenur komsul- [here are my links to code & site screenshots! :~)](https://hkomsul.tumblr.com/post/629168422871252992/fall-2020-web-dev-week-2-reading-response-1)

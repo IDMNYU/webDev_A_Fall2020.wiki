@@ -14,3 +14,4 @@
 * Rebecca - [this is my title](https://twitter.com/rebeccaleopold/status/1303728341145579523/photo/2)
 * Edmund Cheng - My website is [Here](https://2193-edmund.netlify.app) Source Code is [Here](https://github.com/edmundcheng221/2193-Website)
 * Laiba Sarwar - Here is the link to the website [screenshots](https://drive.google.com/file/d/1JN4vnWwq6mTI08erXOsAoWdTRPqCgmVy/view?usp=sharing). The source code for the website is [here](https://github.com/laibasarwar/introtowebdev.git). 
+* Nicole Zhao - Here is my [website](https://nz816.github.io/DM2193_WEBDEV/). The source code and screenshots of the page can be found [here](https://github.com/nz816/DM2193_WEBDEV).

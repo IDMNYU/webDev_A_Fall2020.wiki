@@ -19,4 +19,4 @@
 * Annie Dedas - my code is [here](https://github.com/anniededas/code), the screenshot of the website can also be found there
 * Pamela Buscema - code screenshots are [here](https://github.com/pbuscema/Code) and site screenshot is [here](https://github.com/pbuscema/Code/blob/master/berger_site.jpg)
 * halenur komsul- [here is the link to my code & site screenshots! :~)](https://hkomsul.tumblr.com/post/629174273656913920/fall-2020-web-dev-week-2-reading-response1)
-* Leon Caleb Christian - [Heres The Link 2 My Post](https://intrtwwbdv.tumblr.com/post/629178268794437632)
+* Leon Caleb Christian - [Heres The Link 2 My code and website screen shots :)](https://intrtwwbdv.tumblr.com/post/629178268794437632)

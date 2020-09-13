@@ -17,4 +17,5 @@
 * Nicole Zhao - Here is my [website](https://nz816.github.io/DM2193_WEBDEV/). The source code and screenshots of the page can be found [here](https://github.com/nz816/DM2193_WEBDEV).
 * annlie - my code is [here](https://github.com/annlie/webdev/blob/master/weektwo.html) and my website image is [here](https://i.imgur.com/6uG32Wi.png)
 * Annie Dedas - my code is [here](https://github.com/anniededas/code), the screenshot of the website can also be found there
+* Pamela Buscema - code and screenshots can be found [here](https://github.com/pbuscema/Code) and a screenshot of my response website can be found [here](https://github.com/pbuscema/Code/blob/master/Berger%20site.jpg)
 

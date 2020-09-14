@@ -1,16 +1,37 @@
 #### Class 03 - Monday September 14
 * Discuss Ways of Seeing Websites
-##### In Class Exercise:
+* Intro to Unix
 * Clean the Fridge
+##### [Web Dev Fall 2020 Slack Channel Invite](https://join.slack.com/t/nyu-puf2526/shared_invite/zt-h9ulaa8m-gsgQ0VIciNB4KiAz6X4WBA)
+
+###### Unix
+* [Unix Tutorials](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+* [Unix Commands](https://www.google.com/search?hl=en&q=unix%20commands)
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 
 ##### Assignment for Wednesday:
-#### Class 04 - Wednesday September 17
+* Sign up for our Slack channel - we're sharing it with the morning Web Dev section
+* Finish clean the fridge
+* Install Git on your computer
 
-##### In Class Exercise:
-* Installing Git
+#### Class 04 - Wednesday September 17
 * Prototyping and Publishing
   * Running a local server
   * Git and Git Pages
 
-##### Student Work:
+##### In Class Exercise:
+* Generating an SSH Key + Setting up Github Pages
 
+###### This week's readings:   
+  * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+  * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
+
+###### Assignment for Monday:
+Work must be posted on this page by 6pm Sunday
+* Write 1-3 paragraphs reflecting on the above texts + use as content for your next HTML page. 
+* Create a new directory + give it a sensical name - remember this will become a part of your url. Inside create a new HTML document + add in your response to the reading. 
+* Using a local HTTP server, build your page as you see fit and make sure to include at least two different images - one relative + one absolute. Use at least 6 different semantic HTML tags. Use some basic CSS to change color, make it nice / interesting to look at. Save your work locally.
+* Add your work to your class repo, push to Github + GP + please post a link to your work by your name below before 6pm Sunday Night.
+* Use our Slack channel to ask one another for debugging help. 
+
+##### Student Work:

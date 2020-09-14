@@ -14,3 +14,4 @@
 * halenur komsul &
 * Leon Caleb Christian ☿
 * Annie A Dedas ♛
+* Nicole Zhao 🤑

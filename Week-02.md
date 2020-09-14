@@ -24,4 +24,4 @@
 * Steffi - Here is [the link to my website](file:///Users/arnoldschron/Desktop/Web%20Dev/responseto909class.html) and [the link to my website screen shots] (https://docs.google.com/document/d/10dBqwhXYA9K8pWD8SQtd1d9WMCioWBUkb3EsCljQW0Q/edit?usp=sharing)
 * Derek - Both screenshots can be found [here](https://imgur.com/a/H2eAXDx)
 * Hosanna Tandi - [google doc: ss of html and website, and link to website](https://docs.google.com/document/d/1FxQfhwKaclgDbMlCkhhmwqgEfJK7tQ3K1-7LfVfs4u0/edit?usp=sharing)
-* Christian Huh - [Here is the link to the screenshots of my code and site] (https://imgur.com/a/j148va9)
+* Christian Huh - [Here is the link to the screenshots of my code and site](https://imgur.com/a/j148va9)

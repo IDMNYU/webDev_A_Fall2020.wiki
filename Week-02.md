@@ -25,4 +25,4 @@
 * Derek - Both screenshots can be found [here](https://imgur.com/a/H2eAXDx)
 * Hosanna Tandi - [google doc: ss of html and website, and link to website](https://docs.google.com/document/d/1FxQfhwKaclgDbMlCkhhmwqgEfJK7tQ3K1-7LfVfs4u0/edit?usp=sharing)
 * Christian Huh - [Here is the link to the screenshots of my code and site](https://imgur.com/a/j148va9)
-* Junwei Shi - 
+* Junwei Shi - [My link to my code and my site](https://twitter.com/JunweiShi1/status/1305560412818231302)

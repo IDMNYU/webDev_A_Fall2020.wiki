@@ -1,5 +1,5 @@
 ### Welcome to the Intro to Web Dev - Section A Fall2020 wiki!
-* Rebecca 💬
+* Rebecca 💬 - [My Great Class Site](http://rebleo.github.io)
 * Ruiqi 永远滴神
 * Edmund Cheng 🐶
 * Brandon Win 😔

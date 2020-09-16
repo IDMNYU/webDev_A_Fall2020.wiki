@@ -15,3 +15,4 @@
 * Leon Caleb Christian ☿
 * Annie A Dedas ♛
 * Nicole Zhao 🤑
+* Julia Haskins 🧜‍♀️🌙

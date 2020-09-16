@@ -5,7 +5,7 @@
 * Brandon Win 😔
 * Junwei Shi 🐑简尼！
 * Pamela Buscema🦄✨
-* Annlie Nguyen 🌱
+* Annlie Nguyen 〰️ : [site](https://annlie.github.io/)
 * Hosanna Tandi ^_^
 * Christian Huh 👍 
 * Leslie Huynh 🥴

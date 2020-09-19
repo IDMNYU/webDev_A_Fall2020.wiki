@@ -14,5 +14,5 @@
 * halenur komsul & [:~)](https://hrk297.github.io/)
 * Leon Caleb Christian ☿
 * Annie A Dedas ♛
-* Nicole Zhao 🤑
+* Nicole Zhao 🤑: [SITE](https://nz816.github.io/)
 * Julia Haskins 🧜‍♀️🌙

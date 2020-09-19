@@ -11,7 +11,7 @@
 * Leslie Huynh 🥴
 * Laiba Sarwar :) 
 * Derek Dincer ☉
-* halenur komsul &
+* halenur komsul & [:~)](https://hrk297.github.io/)
 * Leon Caleb Christian ☿
 * Annie A Dedas ♛
 * Nicole Zhao 🤑

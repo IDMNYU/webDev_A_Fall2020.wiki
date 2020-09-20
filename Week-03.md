@@ -39,4 +39,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Rebecca - [My Vannevar Bush + Tim Berners Lee response](https://rebleo.github.io/nyu/s2020/week02/)
 * Edmund Cheng - [My week 3 response](https://edmundcheng221.github.io/week03/)
 * Nicole Zhao - [Week 3 Response](https://nz816.github.io/week03/week03.html)
-* Laiba Sarwar - Here is the [week 3 response](https://laibasarwar.github.io/week03/) and the [website])https://laibasarwar.github.io/).
+* Laiba Sarwar - Here is the [week 3 response](https://laibasarwar.github.io/week03/) and the [website](https://laibasarwar.github.io/).

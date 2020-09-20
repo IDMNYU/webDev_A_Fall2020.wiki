@@ -41,3 +41,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Nicole Zhao - [Week 3 Response](https://nz816.github.io/week03/week03.html)
 * Laiba Sarwar - Here is the [week 3 response](https://laibasarwar.github.io/week03/) and the [website](https://laibasarwar.github.io/).
 * Ruiqi Song - [Week 03 Response](https://Ruiqi0124.github.io/week03/)
+* Leslie Huynh - [Week 3 HW](https://lesliexhuynh.github.io/week03/)

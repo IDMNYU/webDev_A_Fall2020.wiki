@@ -44,4 +44,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Leslie Huynh - [Week 3 HW](https://lesliexhuynh.github.io/week03/)
 * Brandon Win 🤠 - [Week 3 HW](https://bwin-nyu.github.io/week03/index.html)
 * annlie - [week3 response](https://annlie.github.io/week03/)
-* halenur - [still having issues with github so here are screenshots of my work.] (https://hkomsul.tumblr.com/post/629816622548402176)
+* halenur - [still having issues with github so here are screenshots of my work](https://hkomsul.tumblr.com/post/629816622548402176)

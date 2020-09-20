@@ -46,3 +46,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * annlie - [week3 response](https://annlie.github.io/week03/)
 * halenur - [still having issues with github so here are screenshots of my work](https://hkomsul.tumblr.com/post/629816622548402176)
 * Steffi - [couldn't push to repo made in class, had to create a new repo & still having trouble pushing to github, so here's screenshots](https://docs.google.com/document/d/1N3bO7GbtUjWZmJAKnKXcIVeuacycA5Is9AugWhlWoEk/edit?usp=sharing)
+* annie d - [week 03 response](https://anniededas.github.io/week03.html)

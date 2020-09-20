@@ -3,7 +3,7 @@
 * Ruiqi 永远滴神
 * Edmund Cheng 🐶
 * Brandon Win 😔
-* Junwei Shi 🐑简尼 [!](https://JunweiShi666.github.io)
+* Junwei Shi 🐑简尼 [!my class site is here](https://JunweiShi666.github.io)
 * Pamela Buscema🦄✨
 * Annlie Nguyen 〰️ : [site](https://annlie.github.io/)
 * Hosanna Tandi ^_^

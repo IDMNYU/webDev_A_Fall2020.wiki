@@ -8,7 +8,7 @@
 * Annlie Nguyen 〰️ : [site](https://annlie.github.io/)
 * Hosanna Tandi ^_^
 * Christian Huh 👍 
-* Leslie Huynh 🥴 [my site :)](lesliexhuynh.github.io)
+* Leslie Huynh 🥴 [my site :)](https://lesliexhuynh.github.io)
 * Laiba Sarwar :) 
 * Derek Dincer ☉
 * halenur komsul & [:~)](https://hrk297.github.io/)

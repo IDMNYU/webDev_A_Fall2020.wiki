@@ -4,7 +4,7 @@
 * Edmund Cheng 🐶 - [Edmund's Site](https://edmundcheng221.github.io/)
 * Brandon Win 😔
 * Junwei Shi 🐑简尼 [! my class site is here !](https://JunweiShi666.github.io)
-* Pamela Buscema🦄✨
+* Pamela Buscema🦄✨ click [here](https://pbuscema.github.io/) to enter PAMELA'S site
 * Annlie Nguyen 〰️ : [site](https://annlie.github.io/)
 * Hosanna Tandi ^_^
 * Christian Huh 👍 

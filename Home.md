@@ -2,7 +2,7 @@
 * Rebecca 💬 - [My Great Class Site](http://rebleo.github.io)
 * Ruiqi 永远滴神
 * Edmund Cheng 🐶 - [Edmund's Site](https://edmundcheng221.github.io/)
-* Brandon Win 😔
+* Brandon Win 😔 - [My Site](https://bwin-nyu.github.io/)
 * Junwei Shi 🐑简尼 [! my class site is here !](https://JunweiShi666.github.io)
 * Pamela Buscema🦄✨ [this](https://pbuscema.github.io/) is my site
 * Annlie Nguyen 〰️ : [site](https://annlie.github.io/)

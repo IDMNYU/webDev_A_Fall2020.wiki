@@ -48,3 +48,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Steffi - [couldn't push to repo made in class, had to create a new repo & still having trouble pushing to github, so here's screenshots](https://docs.google.com/document/d/1N3bO7GbtUjWZmJAKnKXcIVeuacycA5Is9AugWhlWoEk/edit?usp=sharing)
 * annie d - [week 03 response](https://anniededas.github.io/week03.html)
 * Leon Caleb Christian - [Week 3 Response](https://leon-christian.github.io/W3HW.html)
+* Christian Huh - [had issues with pushing on git so here are my screenshots for the assignment](https://imgur.com/a/6V1kCUW)

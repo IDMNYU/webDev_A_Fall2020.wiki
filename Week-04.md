@@ -7,6 +7,7 @@
 * [MDN Positioning Tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning#Introducing_positioning_)
 * [CSS positioning code](https://github.com/rebleo/webDevSpring2020/tree/master/week03/code)
 
-##### Assignment for...
+##### Assignment for Wednesday
+Make a list of your favorite VISUAL artists or designers. Come to class prepared to discuss and start a pair programming project / design thinking presentation.
 
 #### Class 05 - Wednesday September 23

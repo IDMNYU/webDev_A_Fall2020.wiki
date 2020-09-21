@@ -9,7 +9,7 @@
 * Hosanna Tandi ^_^
 * Christian Huh 👍 
 * Leslie Huynh 🥴 [my site :)](https://lesliexhuynh.github.io)
-* Laiba Sarwar :) 
+* Laiba Sarwar :) [site](https://laibasarwar.github.io/)
 * Derek Dincer ☉
 * halenur komsul & [:~)](https://hrk297.github.io/)
 * Leon Caleb Christian [☿](https://leon-christian.github.io)

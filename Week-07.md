@@ -1,4 +1,5 @@
 #### Class 08 - Monday October 5
+* Midterm user testing
 
 ##### [Week 07 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week07)
 

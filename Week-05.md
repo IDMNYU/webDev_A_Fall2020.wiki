@@ -5,7 +5,7 @@
 
 ##### Assignment for Monday
 * Read - [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
-* Code - 
+* Code - Interactive Self Portraits
 
  
 #### Class 07 - Wednesday September 30
@@ -13,3 +13,5 @@
 * Responsive Web 
   * Flex Display
   * Grid Display(?)
+
+ 

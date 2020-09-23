@@ -18,6 +18,6 @@
   8. Annlie + Julia
 
  
-##### Assignment for Monday
+##### Assignment for Monday October 5
 * Reading to respond - [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Greene, 2014
 * Code - After doing the reading create an interactive self portrait

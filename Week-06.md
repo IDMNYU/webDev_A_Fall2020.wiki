@@ -13,4 +13,6 @@
 
  
 #### Class 09 - Wednesday September 7
-* CSS Animation
+* Responsive Web 
+  * Flex Display
+  * Grid Display(?)

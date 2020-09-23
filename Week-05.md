@@ -7,7 +7,15 @@
 
  
 #### Class 07 - Wednesday September 30
-* Desgin Thinking Presentations
+* Design Thinking Presentations
+  1. Laiba + Pamela
+  2. Brandon + Nicole
+  3. Halenur + Leslie
+  4. Derek + Steffi
+  5. Junwei + Ricky
+  6. Annie + Hosanna
+  7. Christian + Edmund
+  8. Annlie + Julia
 
  
 ##### Assignment for Monday

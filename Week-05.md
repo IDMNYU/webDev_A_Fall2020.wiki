@@ -4,7 +4,8 @@
 
 ##### [Week 05 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week05)
 
-
+##### Assignment for Wedneday
+With your partner work on your presentation. Come to class Monday ready to present your wireframe to the class. Over the weekend do your research - collect images, language and resources to cite. Look into CSS positioning and other resources above to help you code your HTML/CSS slide deck. You'll have time in class to work with your partner and presentations will be on Wednesday.
  
 #### Class 07 - Wednesday September 30
 * Design Thinking Presentations

@@ -6,7 +6,7 @@
 * Junwei Shi 🐑简尼 [! my class site is here !](https://JunweiShi666.github.io)
 * Pamela Buscema🦄✨ [this](https://pbuscema.github.io/) is my site
 * Annlie Nguyen 〰️ : [site](https://annlie.github.io/)
-* Hosanna Tandi ^_^ [here] (https://hosannatandi.github.io/)
+* Hosanna Tandi ^_^ [here](https://hosannatandi.github.io/)
 * Christian Huh 👍 
 * Leslie Huynh 🥴 [my site :)](https://lesliexhuynh.github.io)
 * Laiba Sarwar :) [site](https://laibasarwar.github.io/)

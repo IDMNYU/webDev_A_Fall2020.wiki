@@ -3,9 +3,8 @@
 * Design Thinking presentation code studio
 
 ##### [Week 05 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week05)
-
-##### Assignment for Wedneday
-With your partner work on your presentation. Come to class Monday ready to present your wireframe to the class. Over the weekend do your research - collect images, language and resources to cite. Look into CSS positioning and other resources above to help you code your HTML/CSS slide deck. You'll have time in class to work with your partner and presentations will be on Wednesday.
+#### Assignment for Wednesday:
+Complete your class slide deck and push it to Github. Everyone in the group should have their presentation pushed to Github in advance of class on Wednesday. Come to class with a loose presentation script. Schedule time to meet (over Zoom) and **practice your presentation** with your partner(s) to ensure it is between 7 and 10 minutes and ensure everyone understands the code. 
  
 #### Class 07 - Wednesday September 30
 * Design Thinking Presentations

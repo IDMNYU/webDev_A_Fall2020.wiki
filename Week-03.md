@@ -51,3 +51,4 @@ Work must be posted on this page by 6pm Sunday. Use our Slack channel to ask one
 * Christian Huh - [had issues with pushing on git so here are my screenshots for the assignment](https://imgur.com/a/6V1kCUW)
 * Hosanna - [github issues, here are screenshots](https://docs.google.com/document/d/1AEQcycIhulvu1B30S2adQ_yf1ngLz_6Cn1k0tboHIfg/edit?usp=sharing)
 * Pamela Buscema - [HW for week03](https://pbuscema.github.io/week03index.html)
+* Derek Dincer - [HW week03](https://derekdincer.github.io/week03/index.html)

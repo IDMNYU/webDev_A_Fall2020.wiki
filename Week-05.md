@@ -8,7 +8,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
  
 #### Class 07 - Wednesday September 30
 * Design Thinking Presentations
-  1. Laiba + Pamela
+  1. Laiba + Pamela [Hilma af Klint](https://laibasarwar.github.io/week04/slides/01Atitle.html)
   2. Brandon + Nicole
   3. Halenur + Leslie https://lesliexhuynh.github.io/Jenny_Holzer/
   4. Derek + Steffi

@@ -10,7 +10,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
 * Design Thinking Presentations
   1. Laiba + Pamela [Hilma af Klint](https://laibasarwar.github.io/week04/slides/01Atitle.html)
   2. Brandon + Nicole [Junji Ito](https://bwin-nyu.github.io/junji/1_intro.html)
-  3. Halenur + Leslie https://lesliexhuynh.github.io/Jenny_Holzer/
+  3. Halenur + Leslie [Jenny Holzer](https://lesliexhuynh.github.io/Jenny_Holzer/)
   4. Derek + Steffi
   5. Junwei + Ricky
   6. Annie + Hosanna

@@ -15,7 +15,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
   5. Junwei + Ricky
   6. Annie + Hosanna
   7. Christian + Edmund [Behold](https://edmundcheng221.github.io/monet/slides/home.html)
-  8. Annlie + Julia
+  8. Annlie + Julia [j.a.w cooper](https://annlie.github.io/jcooper/)
 
  
 ##### Reading Assignment for Monday

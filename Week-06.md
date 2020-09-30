@@ -1,5 +1,4 @@
 #### Class 08 - Monday October 5
-* Discuss Interactive Self Portraits
 * Responsive Web 
   * Flex Display
   * Grid Display
@@ -13,6 +12,7 @@
 
  
 #### Class 09 - Wednesday September 7
+
 * Responsive Web 
   * Flex Display
   * Grid Display(?)

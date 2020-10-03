@@ -16,6 +16,7 @@ Complete your class slide deck and push it to Github. Everyone in the group shou
   6. Annie + Hosanna [Salvador Dalí](https://hosannatandi.github.io/dalibackground.html)
   7. Christian + Edmund [Behold](https://edmundcheng221.github.io/monet/slides/home.html)
   8. Annlie + Julia [j.a.w cooper](https://annlie.github.io/jcooper/)
+  9. Leon [Pyer Moss](https://leon-christian.github.io/Pyermoss.html)
 
  
 ##### Reading Assignment for Monday

@@ -1,9 +1,11 @@
-#### Class 08 - Monday October 5
-* Midterm user testing
+#### Class 10 - Monday October 12
+* Discuss net.art sites
+
 
 ##### [Week 07 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week07)
 
 ##### Assignment for Wednesday
 
+
  
-#### Class 09 - Wednesday October 7
+#### Class 11 - Wednesday October 14

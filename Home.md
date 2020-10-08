@@ -15,4 +15,4 @@
 * Annie A Dedas ♛ [my site :)](https://anniededas.github.io/index.html)
 * Nicole Zhao 🤑: [SITE](https://nz816.github.io/)
 * Julia Haskins 🧜‍♀️🌙
-* StEfFi - 
+* StEfFi - [here] (https://steffi-s524.github.io/index.html) she is!!!!!!

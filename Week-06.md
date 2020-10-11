@@ -25,3 +25,4 @@
 ##### Student NET.ART assignments:
 
 Laiba - [My Net Art](https://laibasarwar.github.io/week05/index.html) :) 
+Nicole - [NET.ART](https://nz816.github.io/week06.html)

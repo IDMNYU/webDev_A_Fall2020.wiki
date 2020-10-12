@@ -21,7 +21,7 @@
 * Create a wireframe and sitemap for your [midterm project](https://github.com/IDMNYU/webDev_A_Fall2020/blob/master/week07/mdtrm.pdf) idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
 
 ##### Midterm project proposals:
-* [Edmund's midterm project proposal](https://edmundcheng221.github.io/midterm_idea/midterm.html)
+* Edmund Cheng - [midterm project proposal](https://edmundcheng221.github.io/midterm_idea/midterm.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS

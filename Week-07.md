@@ -2,7 +2,7 @@
 * Discuss net.art sites
 * Image files for the web
 * CSS Animation
-* [Intro to Midterm
+* [Intro to Midterm](https://github.com/IDMNYU/webDev_A_Fall2020/blob/master/week07/mdtrm.pdf)
 
 ##### [Week 07 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week06)
 * [MDN on animation name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
@@ -15,7 +15,7 @@
 * [Edmund, Pamela, Laiba](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
 ##### Assignment for Wednesday
-* Create a wireframe and sitemap for your [midterm project] idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
+* Create a wireframe and sitemap for your [midterm project](https://github.com/IDMNYU/webDev_A_Fall2020/blob/master/week07/mdtrm.pdf) idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 
 
 ##### Midterm project proposals:
  

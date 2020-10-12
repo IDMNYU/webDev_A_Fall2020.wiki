@@ -6,6 +6,7 @@
 
 ##### [Week 07 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week06)
 * [MDN on animation name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
+* [MDN animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
 * [cubic bezier tool](https://cubic-bezier.com/)
 
 ##### Class CSS animation resources:

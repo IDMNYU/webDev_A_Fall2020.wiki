@@ -12,6 +12,7 @@
 ##### Class CSS animation resources:
 * [Annie, Brandon, and Nicole](https://www.w3schools.com/w3css/w3css_animate.asp)
 * [Steffi, Halenur & Hosanna](https://developer.mozilla.org/en-US/docs/Web/CSS/scale)
+* [Edmund, Pamela, Laiba](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
 ##### Assignment for Wednesday
 * Create a wireframe and sitemap for your [midterm project] idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 

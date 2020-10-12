@@ -35,4 +35,4 @@
 * Leslie -[NET.ART](https://lesliexhuynh.github.io/WebArt/)
 * Brandon 🗿 - [noot art](https://bwin-nyu.github.io/apartments/apartments.html)
 * halenur: [^ what they said](https://hrk297.github.io/netart/)
-* Christian: [Net Art](https://christianhuh.github.io/Net_Art.html)
+* Christian: [Net Art](https://christianhuh.github.io/Net_Art/)

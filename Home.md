@@ -14,5 +14,5 @@
 * Leon Caleb Christian [☿](https://leon-christian.github.io)
 * Annie A Dedas ♛ [my site :)](https://anniededas.github.io/index.html)
 * Nicole Zhao 🤑: [SITE](https://nz816.github.io/)
-* Julia Haskins 🧜‍♀️🌙
+* Julia Haskins 🧜‍♀️🌙  [my class site!](https://basketofpeaches.github.io/)
 * StEfFi - [here](https://steffi-s524.github.io/) she is!!!!!!

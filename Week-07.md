@@ -1,5 +1,6 @@
 #### Class 10 - Monday October 12
 * Discuss net.art sites
+* Image files for the web
 * CSS Animation
 * [Intro to Midterm
 

@@ -14,6 +14,7 @@
 * [Annie, Brandon, and Nicole](https://www.w3schools.com/w3css/w3css_animate.asp)
 * [Steffi, Halenur & Hosanna](https://developer.mozilla.org/en-US/docs/Web/CSS/scale)
 * [Edmund, Pamela, Laiba](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
+* [Derek, Julia, Ruiqi](https://css-tricks.com/almanac/properties/a/animation/)
 
 ##### Assignment for Wednesday
 * Create a wireframe and sitemap for your [midterm project](https://github.com/IDMNYU/webDev_A_Fall2020/blob/master/week07/mdtrm.pdf) idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 

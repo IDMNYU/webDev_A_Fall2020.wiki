@@ -15,6 +15,7 @@
 * Code Exercises - [Flexbox Froggie](https://flexboxfroggy.com/) + [Grid Garden](http://cssgridgarden.com)
 * CSS Tricks - [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) + [Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
+
 ##### Assignment for Monday October 12
 * Using Flex and/or Grid display create an interactive artwork. It can be inspired by this week's readings or an interactive self portrait. You could also choose an existing work from art history - graphic design or abstract work - try to recreate it using HTML + CSS. Push to your Github Pages and post [a link below](https://github.com/IDMNYU/webDev_A_Fall2020/wiki/Week-06#student-netart-assignments). 
 * Read: 
@@ -33,3 +34,4 @@
 * Pamela -[my net art🌚](https://pbuscema.github.io/week05/netart.html)
 * Leslie -[NET.ART](https://lesliexhuynh.github.io/WebArt/)
 * Brandon 🗿 - [noot art](https://bwin-nyu.github.io/apartments/apartments.html)
+* halenur: [^ what they said](https://hrk297.github.io/netart/)

@@ -10,7 +10,7 @@
 * [cubic bezier tool](https://cubic-bezier.com/)
 
 ##### Class CSS animation resources:
-* 
+* [Annie, Brandon, and Nicole](https://www.w3schools.com/w3css/w3css_animate.asp)
 
 ##### Assignment for Wednesday
 * Create a wireframe and sitemap for your [midterm project] idea. Create a webpage for them. Host at a url on your Github pages. Be prepared to discuss your idea with the class on Wednesday. 

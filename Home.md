@@ -6,7 +6,7 @@
 * Pamela Buscema🦄✨ [this](https://pbuscema.github.io/) is my site
 * Annlie Nguyen 〰️ : [site](https://annlie.github.io/)
 * Hosanna Tandi ^_^ [here](https://hosannatandi.github.io/)
-* Christian Huh 👍 
+* Christian Huh 👍 [site](https://christianhuh.github.io/)
 * Leslie Huynh 🥴 [my site :)](https://lesliexhuynh.github.io)
 * Laiba Sarwar :) [site](https://laibasarwar.github.io/)
 * Derek Dincer [☉](https://derekdincer.github.io/)

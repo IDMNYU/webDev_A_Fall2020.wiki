@@ -27,6 +27,7 @@
 * Christian Huh - [Midterm Proposal](https://christianhuh.github.io/Midterm_Proposal/)
 * Hosanna - [Midterm Proposal](https://hosannatandi.github.io/midtermproposal.html)
 * Pamela - [midterm proposal🐸](https://pbuscema.github.io/week07/midterm_pitch.html)
+* Leslie Huynh [Midterm Proposal ⟭⟬](https://lesliexhuynh.github.io/Midterm_Proposal/)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS

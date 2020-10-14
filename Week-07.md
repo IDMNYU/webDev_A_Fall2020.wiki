@@ -35,6 +35,7 @@
 * Nicole - [proposal, but make it midterm](https://nz816.github.io/midterm_proposal/index.html)
 * Annie - [mp](https://anniededas.github.io/midterm%20proposal/midtermproposal.html)
 * Laiba - [MP](https://laibasarwar.github.io/week07/sitemap.html)
+* Julia - [midterm 🐶](https://basketofpeaches.github.io/MIDTERMPROPOSAL/MIDTERM.html)
 
 #### Class 11 - Wednesday October 14
 * Midterm project discussion

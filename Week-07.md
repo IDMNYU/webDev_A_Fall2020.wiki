@@ -29,6 +29,7 @@
 * Pamela - [midterm proposal🐸](https://pbuscema.github.io/week07/midterm_pitch.html)
 * Leslie Huynh [Midterm Proposal ⟭⟬](https://lesliexhuynh.github.io/Midterm_Proposal/)
 * Leon - [Midterm Proposal](https://leon-christian.github.io/Midtermp.html)
+* halenur - [midterm 💍] (https://hrk297.github.io/MidtermProposal/)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS

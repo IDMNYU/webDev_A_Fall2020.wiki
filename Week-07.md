@@ -25,6 +25,7 @@
 * Ruiqi Song - [proposal](https://ruiqi0124.github.io/week07/Midterm%20Proposal/proposal.html)
 * Steffi Schron - [MiDtErM PrOpOsAl](https://steffi-s524.github.io/Web-Dev/Week7/midtermplan.html)
 * Christian Huh - [Midterm Proposal](https://christianhuh.github.io/Midterm_Proposal/)
+* Hosanna - [Midterm Proposal](https://hosannatandi.github.io/midtermproposal.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS

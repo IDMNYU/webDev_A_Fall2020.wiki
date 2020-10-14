@@ -1,22 +1,14 @@
 #### Class 10 - Monday October 12
-User testing
-Hosanna
-
-Pamela
-
-Edmund
-
-Julia
-
-Nicole
-
-Brandon
-
-Leslie
-
-Leon
-
-Steffi
+User testing:
+1. Hosanna
+2. Pamela
+3. Edmund
+4. Julia
+5. Nicole
+6. Brandon
+7. Leslie
+8. Leon
+9. Steffi
 
 ##### [Week 08 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week08)
 
@@ -24,19 +16,12 @@ Steffi
 
  
 #### Class 11 - Wednesday October 14
-user testing
-Laiba
-
-Annie
-
-Christian
-
-Ruiqi
-
-Annlie
-
-Derek
-
-Junwei
-
-Halenur
+User testing
+1. Laiba
+2. Annie
+3. Christian
+4. Ruiqi
+5. Annlie
+6. Derek
+7. Junwei
+8. Halenur

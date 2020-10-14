@@ -33,6 +33,7 @@
 * Derek - [Midterm Proposal](https://derekdincer.github.io/week05/index.html)
 * Brandon - [moodtoom propoosal](https://bwin-nyu.github.io/midterm/wireframe.html)
 * Nicole - [proposal, but make it midterm](https://nz816.github.io/midterm_proposal/index.html)
+* Annie - [mp](https://anniededas.github.io/midterm%20proposal/midtermproposal.html)
 
 #### Class 11 - Wednesday October 14
 * Midterm project discussion

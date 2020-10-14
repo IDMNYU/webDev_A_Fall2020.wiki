@@ -26,6 +26,7 @@
 * Steffi Schron - [MiDtErM PrOpOsAl](https://steffi-s524.github.io/Web-Dev/Week7/midtermplan.html)
 * Christian Huh - [Midterm Proposal](https://christianhuh.github.io/Midterm_Proposal/)
 * Hosanna - [Midterm Proposal](https://hosannatandi.github.io/midtermproposal.html)
+* Pamela - [midterm proposal🐸](https://pbuscema.github.io/week07/midterm_pitch.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS

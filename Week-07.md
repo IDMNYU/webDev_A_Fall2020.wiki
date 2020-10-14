@@ -22,7 +22,7 @@
 
 ##### Midterm project proposals:
 * Edmund Cheng - [midterm project proposal](https://edmundcheng221.github.io/midterm_idea/midterm.html)
-* Ruiqi Song - [proposal](https://ruiqi0124.github.io/week07/Midterm%20Proposal/proposal.htmll)
+* Ruiqi Song - [proposal](https://ruiqi0124.github.io/week07/Midterm%20Proposal/proposal.html)
 #### Class 11 - Wednesday October 14
 * Midterm project discussion
 * Intro to JS

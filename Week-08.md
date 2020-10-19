@@ -8,7 +8,7 @@
 ###### User testing group 2:
 6. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
 7. Leon [Midterm WIP](https://leon-christian.github.io/Midterm.html)
-8. Steffi
+8. Steffi - [steffi's midterm wip](https://steffi-s524.github.io/Web-Dev/Week8/NYUBreakdanceHome.html)
 
 ##### [Week 08 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week08)
 

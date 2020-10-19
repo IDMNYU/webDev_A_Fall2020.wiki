@@ -4,7 +4,7 @@ User testing:
 2. Pamela [user test prototype 🐳](https://pbuscema.github.io/week08/midterm_proto.html)
 3. Edmund [user test](https://edmundcheng221.github.io/hooli/hooli.html)
 4. Julia
-5. Nicole [Midterm Prototype}(https://nz816.github.io/Midterm/index.html)
+5. Nicole [Midterm Prototyp](https://nz816.github.io/Midterm/index.html)
 6. Brandon
 7. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
 8. Leon [Midterm WIP](https://leon-christian.github.io/Midterm.html)

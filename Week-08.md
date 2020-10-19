@@ -6,7 +6,7 @@ User testing:
 4. Julia
 5. Nicole
 6. Brandon
-7. Leslie
+7. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
 8. Leon
 9. Steffi
 

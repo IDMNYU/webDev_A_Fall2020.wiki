@@ -1,6 +1,6 @@
 #### Class 10 - Monday October 12
 User testing:
-1. Hosanna
+1. Hosanna [mp user testing](https://hosannatandi.github.io/helloyoongi.html)
 2. Pamela
 3. Edmund
 4. Julia

@@ -1,10 +1,11 @@
 #### Class 10 - Monday October 19
-User testing:
+###### User testing group 1:
 1. Hosanna [mp user testing](https://hosannatandi.github.io/helloyoongi.html)
 2. Pamela [user test prototype 🐳](https://pbuscema.github.io/week08/midterm_proto.html)
 3. Edmund [user test, still WIP](https://edmundcheng221.github.io/hooli/hooli.html)
 4. Brandon
 5. Nicole [Midterm Prototype](https://nz816.github.io/Midterm/index.html)
+###### User testing group 2:
 6. Julia
 7. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
 8. Leon [Midterm WIP](https://leon-christian.github.io/Midterm.html)

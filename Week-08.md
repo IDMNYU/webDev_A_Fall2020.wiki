@@ -2,7 +2,7 @@
 User testing:
 1. Hosanna [mp user testing](https://hosannatandi.github.io/helloyoongi.html)
 2. Pamela [user test prototype 🐳](https://pbuscema.github.io/week08/midterm_proto.html)
-3. Edmund
+3. Edmund [user test](https://edmundcheng221.github.io/hooli/hooli.html)
 4. Julia
 5. Nicole
 6. Brandon

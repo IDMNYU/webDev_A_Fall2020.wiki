@@ -1,10 +1,16 @@
-#### Class 12 - Monday October 19
-* Intro to EcmaScript
+#### Class 13 - Monday October 26
+Midterm project critique
+##### Midterm projects
+* stdnt 1
+* stndnt 2
 
-##### [Week 09 resources]
-* The Medium is the Message
+##### [Week 09 resources] Forthcoming
 
-##### Assignment for Wednesday
+#### Class 14 - Wednesday October 28
+* Intro to EcmaScript (JavaScript)
+  * Native (vanilla) JS Pair programming exercise
 
- 
-#### Class 11 - Wednesday October 21
+##### Assignment for Monday
+* Take the code from your pair programming exercise and make it your own. 
+* Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
+* There will be a programming homework related to the reading due Wednesday.  

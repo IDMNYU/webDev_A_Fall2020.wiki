@@ -1,4 +1,4 @@
-#### Class 10 - Monday October 12
+#### Class 10 - Monday October 19
 User testing:
 1. Hosanna [mp user testing](https://hosannatandi.github.io/helloyoongi.html)
 2. Pamela [user test prototype 🐳](https://pbuscema.github.io/week08/midterm_proto.html)
@@ -13,7 +13,7 @@ User testing:
 ##### [Week 08 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week08)
 
  
-#### Class 11 - Wednesday October 14
+#### Class 11 - Wednesday October 21
 User testing
 1. Laiba
 2. Annie

@@ -6,10 +6,9 @@
 4. Brandon
 5. Nicole [Midterm Prototype](https://nz816.github.io/Midterm/index.html)
 ###### User testing group 2:
-6. Julia
-7. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
-8. Leon [Midterm WIP](https://leon-christian.github.io/Midterm.html)
-9. Steffi
+6. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
+7. Leon [Midterm WIP](https://leon-christian.github.io/Midterm.html)
+8. Steffi
 
 ##### [Week 08 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week08)
 
@@ -24,5 +23,6 @@ User testing
 6. Derek
 7. Junwei
 8. Halenur
+9. Julia
 #### Final version of your midterm project is due - [posted to the Wiki](https://github.com/IDMNYU/webDev_A_Fall2020/wiki/Week-09#midterm-projects) at 11:59 pm Sunday October 25th!
 If you want more feedback on your project post a note to the section c_section channel on Slack. 

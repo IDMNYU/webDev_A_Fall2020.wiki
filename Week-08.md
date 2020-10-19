@@ -23,3 +23,5 @@ User testing
 6. Derek
 7. Junwei
 8. Halenur
+#### Final version of your midterm project is due - [posted to the Wiki](https://github.com/IDMNYU/webDev_A_Fall2020/wiki/Week-09#midterm-projects) at 11:59 pm Sunday October 25th!
+If you want more feedback on your project post a note to the section c_section channel on Slack. 

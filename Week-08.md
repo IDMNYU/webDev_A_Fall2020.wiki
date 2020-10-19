@@ -7,7 +7,7 @@ User testing:
 5. Nicole
 6. Brandon
 7. Leslie [Midterm Site](https://lesliexhuynh.github.io/BTS/index.html)
-8. Leon
+8. Leon [Midterm WIP](https://leon-christian.github.io/Midterm.html)
 9. Steffi
 
 ##### [Week 08 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week08)

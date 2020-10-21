@@ -3,7 +3,7 @@ Midterm project critique
 ##### Midterm projects
 * stdnt 1
 * stndnt 2
-* Edmund Cheng [Behold](https://edmundcheng221.github.io/hooli/hooli.html)
+* Edmund Cheng [*The Hooli Times*](https://edmundcheng221.github.io/hooli/hooli.html)
 
 ##### [Week 09 resources] Forthcoming
 

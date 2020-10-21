@@ -21,7 +21,7 @@
 4. Ruiqi[Let's go](https://ruiqi0124.github.io/week07/Lakers/homepage.html)
 ###### User testing group 2:
 5. Annlie [yoohoo](https://annlie.github.io/midterm/)
-6. Derek
+6. Derek [midterm interactive map](DerekDincer.github.io/week08/index.html)
 7. Junwei
 8. halenur [prototype](https://hrk297.github.io/midtermagain/)
 9. Julia [butterdanish](https://basketofpeaches.github.io/MIDTERM/Butterdanish.html)

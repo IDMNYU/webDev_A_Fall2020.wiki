@@ -19,8 +19,8 @@
 2. Annie [this is fine](https://anniededas.github.io/mid-homepage.html)
 3. Christian
 4. Ruiqi[Let's go](https://ruiqi0124.github.io/week07/Lakers/homepage.html)
-5. Annlie [yoohoo](https://annlie.github.io/midterm/)
 ###### User testing group 2:
+5. Annlie [yoohoo](https://annlie.github.io/midterm/)
 6. Derek
 7. Junwei
 8. halenur [prototype](https://hrk297.github.io/midtermagain/)

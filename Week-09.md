@@ -1,10 +1,9 @@
 #### Class 13 - Monday October 26
 Midterm project critique
 ##### Midterm projects
-* stdnt 1
-* stndnt 2
 * Edmund Cheng [*The Hooli Times*](https://edmundcheng221.github.io/hooli/hooli.html)
 * Laiba Sarwar [*Aftab*](https://laibasarwar.github.io/week08/)
+* Leslie Huynh [ᵇᵗˢ ⟭⟬](lesliexhuynh.github.io/BTS/)
 
 ##### [Week 09 resources] Forthcoming
 

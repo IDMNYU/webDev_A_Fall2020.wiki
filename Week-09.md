@@ -4,6 +4,7 @@ Midterm project critique
 * stdnt 1
 * stndnt 2
 * Edmund Cheng [*The Hooli Times*](https://edmundcheng221.github.io/hooli/hooli.html)
+* Laiba Sarwar [*Aftab*](https://laibasarwar.github.io/week08/)
 
 ##### [Week 09 resources] Forthcoming
 

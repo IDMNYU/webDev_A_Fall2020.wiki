@@ -3,7 +3,7 @@ Midterm project critique
 ##### Midterm projects
 * Edmund Cheng [*The Hooli Times*](https://edmundcheng221.github.io/hooli/hooli.html)
 * Laiba Sarwar [*Aftab*](https://laibasarwar.github.io/week08/)
-* Leslie Huynh [ᵇᵗˢ ⟭⟬](lesliexhuynh.github.io/BTS/)
+* Leslie Huynh [ᵇᵗˢ ⟭⟬](https://lesliexhuynh.github.io/BTS/)
 
 ##### [Week 09 resources] Forthcoming
 

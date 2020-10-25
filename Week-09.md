@@ -5,6 +5,7 @@ Midterm project critique
 * Laiba Sarwar [*Aftab*](https://laibasarwar.github.io/week08/)
 * Leslie Huynh [ᵇᵗˢ ⟭⟬](https://lesliexhuynh.github.io/BTS/)
 * Nicole Zhao [Your Average Voting Guide](https://nz816.github.io/Midterm/index.html)
+* Derek Dincer [https://derekdincer.github.io/week09/index.html](lovely little map)
 
 ##### [Week 09 resources] Forthcoming
 

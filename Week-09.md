@@ -11,6 +11,7 @@ Midterm project critique
 * annlie [yeuu](https://annlie.github.io/midterm/)
 * Pamela Buscema [✨y2k 4ever✨](https://pbuscema.github.io/week09/01midterm_index.html)
 * Christian Huh [Profile](https://christianhuh.github.io/Midterm/)
+* Brandon Win [music library](https://bwin-nyu.github.io/midterm/index.html)
 
 ##### [Week 09 resources] Forthcoming
 

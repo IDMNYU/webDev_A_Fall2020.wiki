@@ -9,8 +9,7 @@ Midterm project critique
 * Ruiqi Song [湖人总冠军！](https://ruiqi0124.github.io/week07/Lakers/homepage.html)
 * Steffi Schron [NYU Breakdance Club](https://steffi-s524.github.io/Web-Dev/Midterm/NYUBreakdanceHome.html)
 * annlie [yeuu](https://annlie.github.io/midterm/)
-* Pamela Buscema[✨y2k 4ever✨](https://pbuscema.github.io/week09/01midterm_index.html)
-
+* hosanna [min yoongi](https://hosannatandi.github.io/helloyoongi.html)
 ##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28

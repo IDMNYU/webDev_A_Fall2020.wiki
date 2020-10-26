@@ -10,6 +10,7 @@ Midterm project critique
 * Steffi Schron [NYU Breakdance Club](https://steffi-s524.github.io/Web-Dev/Midterm/NYUBreakdanceHome.html)
 * annlie [yeuu](https://annlie.github.io/midterm/)
 * Pamela Buscema [✨y2k 4ever✨](https://pbuscema.github.io/week09/01midterm_index.html)
+* Christian Huh [Profile](https://christianhuh.github.io/Midterm/)
 
 ##### [Week 09 resources] Forthcoming
 

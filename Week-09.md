@@ -7,7 +7,7 @@ Midterm project critique
 * Nicole Zhao [So You Wanna Vote?](https://nz816.github.io/Midterm/index.html)
 * Derek Dincer [lovely little map](https://derekdincer.github.io/week09/index.html)
 * Ruiqi Song [湖人总冠军！](https://ruiqi0124.github.io/week07/Lakers/homepage.html)
-* Steffi Schron [NYU Breakdance Club] (https://steffi-s524.github.io/Web-Dev/Midterm/NYUBreakdanceHome.html)
+* Steffi Schron [NYU Breakdance Club](https://steffi-s524.github.io/Web-Dev/Midterm/NYUBreakdanceHome.html)
 
 ##### [Week 09 resources] Forthcoming
 

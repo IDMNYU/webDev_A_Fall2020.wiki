@@ -13,6 +13,7 @@ Midterm project critique
 * Christian Huh [Profile](https://christianhuh.github.io/Midterm/)
 * Brandon Win [music library](https://bwin-nyu.github.io/midterm/index.html)
 * halenur [everyone is so cool](https://hrk297.github.io/midtermagain/)
+* julia h [butterdanish](https://basketofpeaches.github.io/MIDTERM/Butterdanish.html)
 ##### [Week 09 resources] Forthcoming
 
 #### Class 14 - Wednesday October 28

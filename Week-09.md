@@ -16,6 +16,7 @@ Midterm project critique
 * julia h [butterdanish](https://basketofpeaches.github.io/MIDTERM/Butterdanish.html)
 * Hosanna [helloyoongi](https://hosannatandi.github.io/helloyoongi.html)
 * Leon [Aesthetic.html](https://leon-christian.github.io/Mt/Midterm.html)
+* Annie [thing](https://anniededas.github.io/mid-homepage.html)
 
 ##### Assignment for Monday
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967

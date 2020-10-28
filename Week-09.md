@@ -1,4 +1,4 @@
-#### Class 13 - Monday October 26
+#### Class 14 - Wednesday October 28
 Midterm project critique
 ##### Midterm projects
 * Edmund Cheng [*The Hooli Times*](https://edmundcheng221.github.io/hooli/hooli.html)
@@ -15,13 +15,8 @@ Midterm project critique
 * halenur [everyone is so cool](https://hrk297.github.io/midtermagain/)
 * julia h [butterdanish](https://basketofpeaches.github.io/MIDTERM/Butterdanish.html)
 * Hosanna [helloyoongi](https://hosannatandi.github.io/helloyoongi.html)
-##### [Week 09 resources] Forthcoming
 
-#### Class 14 - Wednesday October 28
-* Intro to EcmaScript (JavaScript)
-  * Native (vanilla) JS Pair programming exercise
-
-##### Assignment for Next
-* Take the code from your pair programming exercise and make it your own. 
+##### Assignment for Monday
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
-* There will be a programming homework related to the reading due Wednesday.  
+* There will be a reading response / programming homework related to the reading due TBD
+* [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf) - Marshall McLuhan, 1964

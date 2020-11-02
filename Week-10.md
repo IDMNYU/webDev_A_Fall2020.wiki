@@ -16,6 +16,7 @@
 #### Class 16 - Wednesday November 04
 * Exercise: Native (vanilla) JS Pair programming button 
 * Look at the BUTTON code. 
+#### Button groups
 * Hosanna + Annie
 * Pamela + Laiba
 * Nicole + Julia + Brandon 🤠

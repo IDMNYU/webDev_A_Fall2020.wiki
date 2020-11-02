@@ -18,6 +18,7 @@
 * Look at the BUTTON code. 
 * Hosanna + Annie
 * Pamela + Laiba
+* Nicole + Julia + Brandon 🤠
 
 ##### Assignment for Monday
 * Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].

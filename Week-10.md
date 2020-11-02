@@ -1,11 +1,21 @@
 #### Class 15 - Monday November 02
+* The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
-  * Native (vanilla) JS Pair programming exercise
+  * The DOM
+  * Data Types
+  * Getting DOM Elements + Event Listeners
+* Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159) 
 
 ##### Assignment for Wednesday
-* Take the code from your pair programming exercise and make it your own. 
+* Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
+* Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+* Come to class prepared to work on your button code with your partner. 
 
+##### [Week 10 resources](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week10)
 
- 
 #### Class 16 - Wednesday November 04
+* Exercise: Native (vanilla) JS Pair programming button 
+* Look at the BUTTON code. 
+
 ##### Assignment for Monday
+* Using **ONLY** native JS event listeners program a webpage that is a reading response to the McLuhan reading. Push to your class site and post a link [here].

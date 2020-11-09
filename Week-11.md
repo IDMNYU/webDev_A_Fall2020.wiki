@@ -2,7 +2,8 @@
 * Pair programming - theButton
 * Look at native JS button code
 
-*Pamela+Laiba - [site](https://laibasarwar.github.io/week10/index.html)
+* Pamela+Laiba - [site](https://laibasarwar.github.io/week10/index.html)
+* annlie and steffi - [button](https://annlie.github.io/button/)
 
 
 ##### Assignment for Wednesday

@@ -1,6 +1,6 @@
 #### Class 17 - Monday November 16
-
-##### [Week 10 resources]
+* Pair programming pitchs
+* Code studio
 
 ##### Assignment for Wednesday
 

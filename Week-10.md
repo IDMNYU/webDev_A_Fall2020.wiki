@@ -19,7 +19,7 @@
 #### Button groups - post a link to your button project by your names below
 * Hosanna + Annie + Leslie
 * Pamela + Laiba
-* Nicole + Julia + Brandon 🤠
+* Nicole + Julia + Brandon 🤠 [Our FIRE Buttons](https://nz816.github.io/button_exercise/index.html)
 * Edmund + Christian [Our buttons](https://edmundcheng221.github.io/button/index.html)
 * Halenur + Derek + Ruiqi
 * annlie + steffi [button](https://annlie.github.io/button/)

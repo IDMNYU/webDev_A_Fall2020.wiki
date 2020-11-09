@@ -4,7 +4,6 @@
 
 *Pamela+Laiba - [site](https://laibasarwar.github.io/week10/index.html)
 
-*Derek+Halenur+Ruiqi - [paired programming](https://hrk297.github.io/pairedprogramming2/)
 
 ##### Assignment for Wednesday
 Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].

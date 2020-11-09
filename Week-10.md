@@ -29,3 +29,4 @@
 * Ruiqi [my site](https://ruiqi0124.github.io/week10/reading/index.html)
 * Brandon [my site](https://bwin-nyu.github.io/mcluhan/index.html)
 * Laiba [my site](https://laibasarwar.github.io/week09/index.html)
+* Nicole [what if the message is the medium??](https://nz816.github.io/week10/index.html)

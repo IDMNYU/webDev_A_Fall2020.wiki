@@ -1,11 +1,10 @@
 #### Class 15 - Monday November 09
 * Pair programming - theButton
 * Look at native JS button code
-
-* Pamela+Laiba - [site](https://laibasarwar.github.io/week10/index.html)
-* annlie and steffi - [button](https://annlie.github.io/button/)
-* derek,halenur,ruiqi -[paired programming](https://hrk297.github.io/pairedprogramming2/)
-* hosanna and annie - [paired programmed buttons](https://hosannatandi.github.io/button.html)
+  * Pamela+Laiba - [site](https://laibasarwar.github.io/week10/index.html)
+  * annlie and steffi - [button](https://annlie.github.io/button/)
+  * derek,halenur,ruiqi -[paired programming](https://hrk297.github.io/pairedprogramming2/)
+  * hosanna and annie - [paired programmed buttons](https://hosannatandi.github.io/button.html)
 
 ##### Assignment for Wednesday
 Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].

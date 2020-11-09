@@ -17,7 +17,7 @@
 * Exercise: Native (vanilla) JS Pair programming button 
 * Look at the BUTTON code. 
 #### Button groups
-* Hosanna + Annie
+* Hosanna + Annie + Leslie
 * Pamela + Laiba
 * Nicole + Julia + Brandon 🤠
 * Edmund + Christian

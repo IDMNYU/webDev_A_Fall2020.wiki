@@ -16,16 +16,16 @@
 #### Class 16 - Wednesday November 04
 * Exercise: Native (vanilla) JS Pair programming button 
 * Look at the BUTTON code. 
-#### Button groups
+#### Button groups - post a link to your button project by your names below
 * Hosanna + Annie + Leslie
 * Pamela + Laiba
 * Nicole + Julia + Brandon 🤠
 * Edmund + Christian
 * Halenur + Derek + Ruiqi
 * annlie + steffi
-
+* Leslie + Leon
 ##### Assignment for Monday
-* Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
+Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
 * Ruiqi [my site](https://ruiqi0124.github.io/week10/reading/index.html)
 * Brandon [my site](https://bwin-nyu.github.io/mcluhan/index.html)
 * Laiba [my site](https://laibasarwar.github.io/week09/index.html)

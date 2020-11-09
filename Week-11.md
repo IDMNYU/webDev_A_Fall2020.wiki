@@ -1,8 +1,13 @@
 #### Class 15 - Monday November 09
-
-##### [Week 10 resources]
+* Pair programming - theButton
+* Look at native JS button code
 
 ##### Assignment for Wednesday
+Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
+* Ruiqi [my site](https://ruiqi0124.github.io/week10/reading/index.html)
+* Brandon [my site](https://bwin-nyu.github.io/mcluhan/index.html)
 
- 
+
 #### Class 16 - Wednesday November 11
+* Look at McLuhan sites
+* Intro to JQuery

@@ -2,6 +2,8 @@
 * Pair programming - theButton
 * Look at native JS button code
 
+*Pamela+Laiba - [site](https://laibasarwar.github.io/week10/index.html)
+
 ##### Assignment for Wednesday
 Using **ONLY** native JS event listeners program a webpage that is a reading response to the [McLuhan reading](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Push to your class site and post a link [here].
 * Ruiqi [my site](https://ruiqi0124.github.io/week10/reading/index.html)
@@ -11,3 +13,4 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 #### Class 16 - Wednesday November 11
 * Look at McLuhan sites
 * Intro to [JQuery](https://api.jquery.com/)
+

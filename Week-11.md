@@ -15,7 +15,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * Edmund [Edmund's Response](https://edmundcheng221.github.io/mcluhan/mcluhan.html)
 * Derek [like what](https://derekdincer.github.io/week11/index.html)
 * Christian [response](https://christianhuh.github.io/McLuhan_Response/index.html)
-* Leon [Response](https://leon-christian.github.io/W10H.html)
+* Leon [Response](https://leon-christian.github.io/W10HW.html)
 * Pamela's [response](https://pbuscema.github.io/week11/message_index.html)
 * halenur [...](https://hrk297.github.io/mass_age.html/)
 * Leslie [response](https://lesliexhuynh.github.io/McLuhan/)

@@ -19,6 +19,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * Pamela's [response](https://pbuscema.github.io/week11/message_index.html)
 * halenur [...](https://hrk297.github.io/mass_age.html/)
 * Leslie [response](https://lesliexhuynh.github.io/McLuhan/)
+* Annie [yes](https://anniededas.github.io/week10/main.html)
 
 #### Class 16 - Wednesday November 11
 * Look at McLuhan sites

@@ -16,6 +16,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * Derek [like what](https://derekdincer.github.io/week11/index.html)
 * Christian [response](https://christianhuh.github.io/McLuhan_Response/index.html)
 * Leon [Response](https://leon-christian.github.io/W10HW.html)
+* Pamela's [response](https://pbuscema.github.io/week11/message_index.html)
 
 #### Class 16 - Wednesday November 11
 * Look at McLuhan sites

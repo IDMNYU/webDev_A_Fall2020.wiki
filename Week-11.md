@@ -21,6 +21,7 @@ Using **ONLY** native JS event listeners program a webpage that is a reading res
 * Leslie [response](https://lesliexhuynh.github.io/McLuhan/)
 * Annie [yes](https://anniededas.github.io/week10/main.html)
 * Hosanna [response](https://hosannatandi.github.io/mm.html)
+* Steffi [McLuhan Response](https://steffi-s524.github.io/Web-Dev/Week11/McLuhan.html)
 
 #### Class 16 - Wednesday November 11
 * Look at McLuhan sites

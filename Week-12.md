@@ -7,6 +7,8 @@
   * Edmund + Christian
   * Ruiqi + Junwei
   * Derek + Steffi
+  * Leon + Leslie
+  * Annile + Halenur
 
 
 

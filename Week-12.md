@@ -5,6 +5,8 @@
   * Brandon + Nicole
   * Laiba + Pamela [Our Poetry Book](https://docs.google.com/presentation/d/17n5dzC9dlBTWgRdlXWbRKMkvScMSCu3x21T1-OkAJYg/edit#slide=id.p)
   * Edmund + Christian
+  * Ruiqi + Junwei
+
 
 
 ##### Assignment for Wednesday

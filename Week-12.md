@@ -8,7 +8,7 @@
   * Ruiqi + Junwei
   * Derek + Steffi
   * Leon + Leslie
-  * Annile + Halenur
+  * Annile, Halenur + Julia
 
 
 #### Class 18 - Wednesday November 18

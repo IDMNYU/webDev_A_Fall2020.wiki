@@ -1,5 +1,5 @@
 #### Class 17 - Monday November 16
-* Pair programming meetings
+* [jq](https://api.jquery.com/) pair programming studio
 * Pair programming pitchs
   * Annie + Hosanna
   * Brandon + Nicole [Proposal](https://docs.google.com/presentation/d/1vZ0LGRvDZCtjapTBT_r9qYxVsnW-VkXvxgXT7TCCgR8/edit?usp=sharing)
@@ -11,8 +11,5 @@
   * Annile + Halenur
 
 
-
-##### Assignment for Wednesday
-
- 
 #### Class 18 - Wednesday November 18
+* [jq](https://api.jquery.com/) pair programming studio

@@ -5,7 +5,7 @@
   * Brandon + Nicole [Proposal](https://docs.google.com/presentation/d/1vZ0LGRvDZCtjapTBT_r9qYxVsnW-VkXvxgXT7TCCgR8/edit?usp=sharing)
   * Laiba + Pamela [Our Poetry Book](https://docs.google.com/presentation/d/17n5dzC9dlBTWgRdlXWbRKMkvScMSCu3x21T1-OkAJYg/edit#slide=id.p)
   * Edmund + Christian [Our trash proposal](https://docs.google.com/presentation/d/168-prCAYWibnVLUPYM7OqcLSF2sKtxacnyUQ6eO_w80/edit?usp=sharing)
-  * Ruiqi + Junwei
+  * Ruiqi + Junwei [Flappy Bird](https://docs.google.com/presentation/d/1b30XdheU2zcZlcNrcyow_leKAhv9kLm-KFq9CYEOaNw/edit?usp=sharing)
   * Derek + Steffi
   * Leon + Leslie
   * Annile, Halenur + Julia

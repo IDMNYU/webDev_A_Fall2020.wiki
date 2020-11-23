@@ -23,3 +23,4 @@
 
 #### JQuery pair programming projects:
 * annlie, halenur, julia [color color](https://annlie.github.io/colorboxes/)
+* Leslie + Leon [cocktail creator](https://lesliexhuynh.github.io/CC/)

@@ -9,6 +9,7 @@
   * Derek + Steffi [Build-a-Burger](https://docs.google.com/presentation/d/1CIIWjazwToOxwJ3CUtfaTPv1I8G6n7Xo0L5EJsDYNP4/edit#slide=id.gac02f9a3c7_0_330)
   * Leon + Leslie [Cocktail Creator](https://docs.google.com/presentation/d/1XJG67fgitDArB3AZJdvje6dfvRiIk3tFaAz1nT9e2BA/edit?usp=sharing)
   * Annile, Halenur + Julia [pitch](https://docs.google.com/presentation/d/11K6889KiwPG3mem5AXEJOv4mAh_oufF30cvh52gKmLU/edit?usp=sharing)
+  * Laiba + Pamela [book](https://laibasarwar.github.io/week12/index.html)
 
 
 #### Class 18 - Wednesday November 18

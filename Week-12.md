@@ -21,3 +21,4 @@
 * Start thinking of an idea for your final project
 
 #### JQuery pair programming projects:
+* annlie, halenur, julia [color color] (https://annlie.github.io/colorboxes/)

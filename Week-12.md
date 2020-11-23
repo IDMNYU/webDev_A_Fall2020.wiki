@@ -18,3 +18,5 @@
 #### HW for Monday
 * Finish you pair JQ project and be prepared to talk about it in class Monday
 * Start thinking of an idea for your final project
+
+#### JQuery pair programming projects:

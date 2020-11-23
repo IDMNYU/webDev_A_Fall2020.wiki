@@ -23,3 +23,4 @@
 
 #### JQuery pair programming projects:
 * annlie, halenur, julia [color color](https://annlie.github.io/colorboxes/)
+* [Edmund + Christian](https://edmundcheng221.github.io/clock/HTML/ny_time.html)

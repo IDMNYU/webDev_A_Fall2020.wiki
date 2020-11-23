@@ -14,7 +14,7 @@
 #### Class 18 - Wednesday November 18
 * [jq](https://api.jquery.com/) pair programming studio
 * Ruiqi + Junwei [flappy bird](https://ruiqi0124.github.io/week11/index.html)
-* Leslie + Leon [cocktail creator](https://lesliexhuynh.github.io/CC/)
+
 
 
 #### HW for Monday
@@ -23,4 +23,3 @@
 
 #### JQuery pair programming projects:
 * annlie, halenur, julia [color color](https://annlie.github.io/colorboxes/)
-* [Edmund + Christian](https://edmundcheng221.github.io/clock/HTML/ny_time.html)

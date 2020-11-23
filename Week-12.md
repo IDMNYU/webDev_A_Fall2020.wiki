@@ -14,6 +14,7 @@
 #### Class 18 - Wednesday November 18
 * [jq](https://api.jquery.com/) pair programming studio
 * Ruiqi + Junwei [flappy bird](https://ruiqi0124.github.io/week11/index.html)
+* Laiba + Pamela [book](https://laibasarwar.github.io/week12/index.html)
 
 
 

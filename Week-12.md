@@ -13,7 +13,7 @@
 
 #### Class 18 - Wednesday November 18
 * [jq](https://api.jquery.com/) pair programming studio
-* Ruiqi [JQ](https://ruiqi0124.github.io/week11/index.html)
+* Ruiqi + Junwei [JQ](https://ruiqi0124.github.io/week11/index.html)
 
 #### HW for Monday
 * Finish you pair JQ project and be prepared to talk about it in class Monday

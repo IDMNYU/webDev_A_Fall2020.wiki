@@ -28,3 +28,4 @@
 * Derek and Steffi [burger](https://derekdincer.github.io/week13/index.html)
 * [Edmund+Christian](https://edmundcheng221.github.io/clock/HTML/ny_time.html)
 * annie + hosanna [we struggled](https://anniededas.github.io/week12/pairp2.html)
+* Brandon + Nicole [Our Curated Library](https://bwin-nyu.github.io/curation/index.html)

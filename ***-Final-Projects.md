@@ -1,3 +1,4 @@
 Prompt [here](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week13)
 #### Stduent Work
 * Rebecca - [my great presentation!]() + website
+* nicole - [i am proposing 💍](https://nz816.github.io/final_proposal/index.html)

@@ -3,4 +3,4 @@ Prompt [here](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week13)
 * Rebecca - [my great presentation!]() + website
 * nicole - [i am proposing 💍](https://nz816.github.io/final_proposal/index.html)
 * Pamela - [🤩final proposal🤩](https://pbuscema.github.io/week14/finalproposal.html)
-* annlie - [finalprop_](https://annlie.github.io/finalprop/)
+* annlie's [finalprop_](https://annlie.github.io/finalprop/)

@@ -1,5 +1,5 @@
 Prompt [here](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week13)
-#### Stduent Work
+#### Student Work
 * Rebecca - [my great presentation!]() + [Prototype]() + and then the final website
 * nicole - [i am proposing 💍](https://nz816.github.io/final_proposal/index.html) + [User Testing Prototype](https://nz816.github.io/final/index.html)
 * Pamela - [🤩final proposal🤩](https://pbuscema.github.io/week14/finalproposal.html) + [*prototype*](https://pbuscema.github.io/week15/usertest.html)

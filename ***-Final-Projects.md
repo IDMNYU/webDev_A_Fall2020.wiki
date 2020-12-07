@@ -2,7 +2,7 @@ Prompt [here](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week13)
 #### Stduent Work
 * Rebecca - [my great presentation!]() + [Prototype]() + and then the final website
 * nicole - [i am proposing 💍](https://nz816.github.io/final_proposal/index.html) + [User Testing Prototype](https://nz816.github.io/final/index.html)
-* Pamela - [🤩final proposal🤩](https://pbuscema.github.io/week14/finalproposal.html)
+* Pamela - [🤩final proposal🤩](https://pbuscema.github.io/week14/finalproposal.html) + [*prototype*](https://pbuscema.github.io/week15/usertest.html)
 * annlie's [finalprop_](https://annlie.github.io/finalprop/) and [prototype](https://annlie.github.io/yeuu/)
 * Derek [final project](https://derekdincer.github.io/week14/index.html)
 * annie's [proposal!](https://docs.google.com/presentation/d/1TM_Cm8Y6n-GUL2PjzneYvy6XchMq-5QUj6Vq7tHHuZI/edit?usp=sharing)

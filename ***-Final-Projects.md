@@ -2,7 +2,7 @@ Prompt [here](https://github.com/IDMNYU/webDev_A_Fall2020/tree/master/week13)
 #### Student Work
 * Rebecca - [my great presentation!]() + [Prototype]() + and then the final website
 * nicole - [i am proposing 💍](https://nz816.github.io/final_proposal/index.html) + [User Testing Prototype](https://nz816.github.io/final/index.html) + [final site](https://nz816.github.io/final/index.html)
-* Pamela - [🤩final proposal🤩](https://pbuscema.github.io/week14/finalproposal.html) + [prototype](https://pbuscema.github.io/week15/usertest.html) + [final WIP](https://pbuscema.github.io/week15/usertest.html)
+* Pamela - [🤩final proposal🤩](https://pbuscema.github.io/week14/finalproposal.html) + [prototype](https://pbuscema.github.io/week15/usertest.html) + [final WIP](https://pbuscema.github.io/week15/usertest.html) + [well this is it🥲](https://pbuscema.github.io/week15/usertest.html)
 * annlie's [finalprop_](https://annlie.github.io/finalprop/) and [final site (in progress until sunday!!!)](https://annlie.github.io/yeuu/)
 * annie's [proposal!](https://docs.google.com/presentation/d/1TM_Cm8Y6n-GUL2PjzneYvy6XchMq-5QUj6Vq7tHHuZI/edit?usp=sharing)
 * Leslie - [a proposal for you](https://lesliexhuynh.github.io/Final/index.html) // [final](https://lesliexhuynh.github.io/Resume/index.html)
